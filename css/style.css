@@ -1,17 +1,23 @@
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
 
-:root{
-    --color-principal: #ff3e3e;
-    --gradiente: linear-gradient(45deg, #ff3e3e, #7a0000);
-    --gold-color: #d4af37;
-    --backgound: #0f1115;
-    --bg-card: #2a2e37;
+:root {
+  --color-principal: #ff3e3e;
+  --gradiente: linear-gradient(45deg, #ff3e3e, #7a0000);
+  --gold-color: #d4af37;
+  --backgound: #0f1115;
+  --bg-card: #2a2e37;
 }
 
-body{
-    font-family: "Montserrat", sans-serif;
+body {
+  font-family: "Montserrat", sans-serif;
 }
 
-.navbar-background{
-    background-color: rgba(0, 0, 0, 0.90);
+.navbar-background {
+  background-color: rgba(0, 0, 0, 0.9);
+}
+
+.navbar-logo {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2.2rem;
+  letter-spacing: 3px;
 }
