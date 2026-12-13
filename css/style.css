@@ -30,3 +30,24 @@ main {
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
+
+.social-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 44px;
+  height: 44px;
+
+  background-color: #101114;
+  border: 1px solid #292c32;
+  border-radius: 50%;
+
+  color: white;
+  text-decoration: none;
+}
+
+.social-icon:hover {
+  border-color: #dc3545;
+  color: var(--color-principal);
+}
