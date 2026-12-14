@@ -31,6 +31,16 @@ main {
   -webkit-text-fill-color: transparent;
 }
 
+/* Banner */
+#carruselPeliculas {
+  height: 50vh;
+
+  img {
+    height: 50vh;
+    object-fit: cover;
+  }
+}
+
 .social-icon {
   display: flex;
   justify-content: center;
@@ -50,4 +60,28 @@ main {
 .social-icon:hover {
   border-color: #dc3545;
   color: var(--color-principal);
+}
+
+/* media tables */
+@media (width >= 768px) {
+  #carruselPeliculas {
+    height: 70vh;
+
+    img {
+      height: 70vh;
+      object-fit: cover;
+    }
+  }
+}
+
+/* media pc */
+@media (width >= 992px) {
+  #carruselPeliculas {
+    height: 100vh;
+
+    img {
+      height: 100vh;
+      object-fit: cover;
+    }
+  }
 }
