@@ -41,6 +41,14 @@ main {
   }
 }
 
+.titulo-pelicula {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 3rem;
+  color: white;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
 .social-icon {
   display: flex;
   justify-content: center;
